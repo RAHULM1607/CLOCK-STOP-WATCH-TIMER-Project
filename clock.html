@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clock | Stopwatch | Timer</title>
+  <link rel="stylesheet" href="clock.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="clock">Clock</button>
+      <button class="tab-btn" data-tab="stopwatch">Stopwatch</button>
+      <button class="tab-btn" data-tab="timer">Timer</button>
+    </div>
+
+    <div class="tab-content active" id="clock">
+      <div id="digital-clock" class="display">00:00:00 AM</div>
+    </div>
+
+    <div class="tab-content" id="stopwatch">
+      <div id="stopwatch-display" class="display">00:00:00</div>
+      <div class="controls">
+        <button id="start-stopwatch">Start</button>
+        <button id="stop-stopwatch">Stop</button>
+        <button id="reset-stopwatch">Reset</button>
+      </div>
+    </div>
+
+    <div class="tab-content" id="timer">
+      <div class="timer-inputs">
+        <input type="number" id="minutes" placeholder="Min" min="0">
+        <input type="number" id="seconds" placeholder="Sec" min="0" max="59">
+      </div>
+      <div id="timer-display" class="display">00:00</div>
+      <div class="controls">
+        <button id="start-timer">Start</button>
+        <button id="pause-timer">Pause</button>
+        <button id="reset-timer">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="clock.js"></script>
+</body>
+</html>
